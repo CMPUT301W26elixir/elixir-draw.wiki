@@ -1,5 +1,5 @@
 ## February 3, 2026
-### Attendance
+**Attendance:**
 - [x] Jordan
 - [x] Ilya
 - [x] Ahyan
@@ -7,7 +7,7 @@
 - [x] Faiz
 - [x] Priyanshu
 
-### Discussion Summary
+**Discussion Summary:**
 - Went through the project part 2 requirements
 - Read the description as a group
 - Look into the importance of features and difficulty of implementing
@@ -19,7 +19,7 @@
 
 ---
 ## February 10, 2026
-### Attendance
+**Attendance:**
 - [x] Jordan
 - [x] Ilya
 - [x] Ahyan
@@ -27,7 +27,7 @@
 - [x] Faiz
 - [x] Priyanshu
 
-### Discussion Summary
+**Discussion Summary:**
 - Cleared up roles further
   - Storyboards -> Group/organize appropriately and keep clear
   - Risk levels can be done without the storyboard
@@ -36,5 +36,5 @@
 - Only use details when trying to update / change information
 - Backlogs must have all user stories
 
-### Deliverables for next meeting
+**Deliverables for next meeting:**
 - Finish Storyboards, backlogs and CRC Cards
