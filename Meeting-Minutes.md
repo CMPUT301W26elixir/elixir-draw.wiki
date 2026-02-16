@@ -7,6 +7,7 @@
 - [x] Faiz
 - [x] Priyanshu
 
+
 **Discussion Summary:**
 - Went through the project part 2 requirements
 - Read the description as a group
@@ -27,6 +28,7 @@
 - [x] Faiz
 - [x] Priyanshu
 
+
 **Discussion Summary:**
 - Cleared up roles further
   - Storyboards -> Group/organize appropriately and keep clear
@@ -35,6 +37,7 @@
 - Do not add login / credentials / passwords to the app (App is based off of device ID)
 - Only use details when trying to update / change information
 - Backlogs must have all user stories
+
 
 **Deliverables for next meeting:**
 - Finish Storyboards, backlogs and CRC Cards
