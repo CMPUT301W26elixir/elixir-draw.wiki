@@ -1,3 +1,5 @@
+## Data Models
+
 ### Class: User
 | Responsibility | Collaborators |
 |----------------|---------------|
