@@ -7,7 +7,6 @@
 - [x] Faiz
 - [x] Priyanshu
 
-
 ### Discussion Summary
 - Went through the project part 2 requirements
 - Read the description as a group
@@ -18,6 +17,8 @@
   - Priyanshu, Faiz -> Backlog
   - Fahad -> CRC Cards
 
+### TODO
+- Read the description as a group
 ---
 ## February 10, 2026
 ### Attendance
@@ -28,7 +29,6 @@
 - [x] Faiz
 - [x] Priyanshu
 
-
 ### Discussion Summary
 - Cleared up roles further
   - Storyboards -> Group/organize appropriately and keep clear
@@ -38,6 +38,19 @@
 - Only use details when trying to update / change information
 - Backlogs must have all user stories
 
-
 ### TODO
 - Finish Storyboards, backlogs and CRC Cards
+---
+## February 24, 2026
+### Attendance
+- [ ] Jordan
+- [ ] Ilya
+- [ ] Ahyan
+- [ ] Fahad
+- [ ] Faiz
+- [ ] Priyanshu
+
+### Discussion Summary
+
+### TODO
+
