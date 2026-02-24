@@ -1,5 +1,7 @@
 Welcome to the elixir-draw wiki!
 
+---
+
 ## Team Members
 | Name              | CCID     | GitHub |
 |-------------------|----------|--------|
@@ -10,6 +12,9 @@ Welcome to the elixir-draw wiki!
 | Faiz Malik        | mmalik6  | [faiz1357](https://github.com/faiz1357) |
 | Priyanshu Dave    | pndave   | [PriyanshuDave00](https://github.com/priyanshudave00) |
 
+---
 
+## Project Part 2 Deliverables
 
+---
 
