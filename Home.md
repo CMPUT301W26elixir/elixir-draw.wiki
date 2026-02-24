@@ -1,6 +1,6 @@
 <img src="https://github.com/user-attachments/assets/74c0ca5a-aac3-4464-a523-124f66992940" width="100%">
 
-### Welcome to Team Elixir’s Wiki for Allot
+### Welcome to Team Elixir’s Wiki for Allot!
 
 Allot is a lottery-based event registration system developed for CMPUT 301 (Software Engineering).
 
