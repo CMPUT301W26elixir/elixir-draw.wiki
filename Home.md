@@ -18,6 +18,9 @@ Allot is designed to provide a fair and accessible way for users to register for
 | Faiz Malik        | mmalik6  | [faiz1357](https://github.com/faiz1357) |
 | Priyanshu Dave    | pndave   | [PriyanshuDave00](https://github.com/priyanshudave00) |
 
+[![CRC Cards](https://github.com/user-attachments/assets/288f613d-d684-4275-98c2-b3ec55d82db2)](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/CRC-Cards)
+
+
 
 ## Project Part 2 Deliverables
 - [CRC Cards](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/CRC-Cards)
