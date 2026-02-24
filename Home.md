@@ -18,12 +18,8 @@ Allot is designed to provide a fair and accessible way for users to register for
 | Faiz Malik        | mmalik6  | [faiz1357](https://github.com/faiz1357) |
 | Priyanshu Dave    | pndave   | [PriyanshuDave00](https://github.com/priyanshudave00) |
 
-[![CRC Cards](https://github.com/user-attachments/assets/288f613d-d684-4275-98c2-b3ec55d82db2)](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/CRC-Cards)
-
-
-
 ## Project Part 2 Deliverables
-- [CRC Cards](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/CRC-Cards)
-- [Product Backlog](https://github.com/orgs/CMPUT301W26elixir/projects/1)
-- [Storyboard](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/Storyboard)
-- [UI Mockup](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/UI-Mockup)
+[<img src="https://github.com/user-attachments/assets/ed8b0258-99a1-4f8e-9297-644391654605" width="20%">](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/CRC-Cards)
+[<img src="https://github.com/user-attachments/assets/5d4b255b-6c6f-4452-afa6-809e256818ce" width="20%">](https://github.com/orgs/CMPUT301W26elixir/projects/1)
+[<img src="https://github.com/user-attachments/assets/2398acc9-5554-4bac-bc18-ce8d6f492985" width="20%">](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/Storyboard)
+[<img src="https://github.com/user-attachments/assets/2a69da45-909b-441a-828e-49dc1a345b1a" width="20%">](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/UI-Mockup)
