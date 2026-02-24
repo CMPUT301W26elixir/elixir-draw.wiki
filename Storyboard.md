@@ -1,1 +1,2 @@
-<img src="https://github.com/user-attachments/assets/65a2df74-a1f2-4c40-bb27-e6c0780d98e9" width="100%">
+## Profile Setup and Management
+<img src="https://github.com/user-attachments/assets/1f88e94b-6c90-4491-8b88-6139eabd5a60" width="100%">
