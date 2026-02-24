@@ -1,6 +1,12 @@
-Welcome to the elixir-draw wiki!
+<img src="https://github.com/user-attachments/assets/74c0ca5a-aac3-4464-a523-124f66992940" width="60%">
 
----
+### Welcome to Team Elixir’s Wiki for Allot
+
+Allot is a lottery-based event registration system developed for CMPUT 301 (Software Engineering).
+
+Allot is designed to provide a fair and accessible way for users to register for high-demand community events. Instead of competing in a first-come, first-served system, users join a waiting list during a defined registration period. Once registration closes, participants are randomly selected through a transparent lottery process.
+
+***
 
 ## Team Members
 | Name              | CCID     | GitHub |
@@ -12,9 +18,9 @@ Welcome to the elixir-draw wiki!
 | Faiz Malik        | mmalik6  | [faiz1357](https://github.com/faiz1357) |
 | Priyanshu Dave    | pndave   | [PriyanshuDave00](https://github.com/priyanshudave00) |
 
----
 
 ## Project Part 2 Deliverables
-
----
-
+- [CRC Cards](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/CRC-Cards)
+- [Product Backlog](https://github.com/orgs/CMPUT301W26elixir/projects/1)
+- [Storyboard](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/Storyboard)
+- [UI Mockup](https://github.com/CMPUT301W26elixir/elixir-draw/wiki/UI-Mockup)
