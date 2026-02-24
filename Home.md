@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/74c0ca5a-aac3-4464-a523-124f66992940" width="60%">
+<img src="https://github.com/user-attachments/assets/74c0ca5a-aac3-4464-a523-124f66992940" width="100%">
 
 ### Welcome to Team Elixir’s Wiki for Allot
 
