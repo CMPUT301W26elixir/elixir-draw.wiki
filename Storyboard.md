@@ -19,6 +19,10 @@
 ### Organizer: Create Event
 <img src="https://github.com/user-attachments/assets/3b3b15c7-23ff-4ec5-963c-8226540a4bce" width="100%">
 
+### Organizer: Manage Event & Lottery
+[PDF Version](https://github.com/user-attachments/files/25531250/OrganizerManagement.pdf)
+<img src="https://github.com/user-attachments/assets/2fb5ac1e-9ec2-4cc1-b07c-feaef45142f9" width="100%">
+
 ## Admin Storyboards
 
 ### Admin: Admin View
