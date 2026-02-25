@@ -43,14 +43,31 @@
 ---
 ## February 24, 2026
 ### Attendance
-- [ ] Jordan
-- [ ] Ilya
-- [ ] Ahyan
-- [ ] Fahad
-- [ ] Faiz
-- [ ] Priyanshu
+- [x] Jordan
+- [x] Ilya
+- [x] Ahyan
+- [x] Fahad
+- [x] Faiz
+- [x] Priyanshu
 
 ### Discussion Summary
+- Use Google Cloud to help with backend setup
+- Set up CI and branch protection on main (require PR + passing checks)
+- Do not push the api keys (maps)
+  - use environmental vars
+  - Store key in github secrets
+  - Add secret scanning like gitleaks
+- Keep project organized (model, database, UI folders)
+- Build Database + Model layer first
+  - Methods return objects
+  - Convert data to objects and interact through them
+- Add javadocs for most stuff will help (model, database, key activities)
+- Write 10-15 UI tests for main features
+- Create UML diagram (main classes + relationships important)
+- Use proper git workflow (feature branches, PRs)
 
 ### TODO
+- Enable branch protection and setup CI
+- Setup github secrets stuff
+- Start part 3
 
