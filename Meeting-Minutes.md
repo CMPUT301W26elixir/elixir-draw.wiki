@@ -71,3 +71,76 @@
 - Setup github secrets stuff
 - Start part 3
 
+## March 3, 2026
+### Attendance
+- [x] Jordan
+- [x] Ilya
+- [x] Ahyan
+- [x] Fahad
+- [x] Faiz
+- [x] Priyanshu
+
+### Discussion Summary
+- Use Google Cloud to support backend infrastructure
+  - Image storage
+  - Maps integration
+  - Use free student credits
+- Complete Organizer/Admin setup before full admin features
+- Prioritize Model and Database layer setup first
+  - Helps speed up development for everyone
+  - Allows UI to build on stabe data structures
+- Implement UI layer after model/database is functional
+- UML diagram will be created towards the end
+  - Focus on major classes and relationships
+  - Will not be graded extremely strictly
+- Project scope will likely include entrant and organizer roles
+  - Joining events
+  - Creating events
+  - Creating user profiles
+  - Lottery functionality
+- Event management features may include
+  - Event creation
+  - Event participation
+  - Organizer event management
+  - Admin viewing notification logs
+  - Admin ability to delete events
+- Project deviverables include
+  - Roughly half of the user stories
+  - 10-15 UI tests for major functionality
+  - Unit tests
+  - Updates to part 2 deliverables
+  - JavaDocs
+  - UML diagram
+  - Sprint planning documentation
+
+### Sprint Planning
+- Front-end Development
+  - Jordan
+  - Ahyan
+  - Fahad
+- Database setup
+  - Ilya
+- Backend development
+  - Faiz
+  - Priyanshu
+- UML Diagram
+  - All
+
+### TODO
+- Setup Google Cloud services
+  - Image storage
+  - Maps integration?
+  - Attach billing card for credits...
+- Build model and database layers
+- Implement entrant and organizer functionality
+- Implement the event-related features
+- Do some Admin features
+  - View noti logs
+  - Delete events
+- Develop UI after backend structure is ready
+- 10-15 UI tests
+- Unit tests
+- Part 2 deliverables updated based on feedback
+- Javadocs
+- UML Diagram
+
