@@ -118,13 +118,23 @@
   - Jordan
   - Ahyan
   - Fahad
+UI Screens for event creation, joining events, and user profiles
+Integrate UI with backend models and database
+
 - Database setup
   - Ilya
+  - Jordan
+Configure the database structure, create collections/tables for users, events, and lottery entries and implement data access methods
+
 - Backend development
   - Faiz
   - Priyanshu
+  - Ilya
+Implement event logic, lottery system functionality, organizer and entrant roles and API interactions with database
+
 - UML Diagram
   - All
+Document major classes and relationships and finalize the diagram new the end of the sprint
 
 ### TODO
 - Setup Google Cloud services
