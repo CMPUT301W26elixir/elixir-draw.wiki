@@ -137,3 +137,14 @@
 | :--- | :--- |
 | - Compile Enrolled Entrant data into a CSV format | NotificationList |
 | - Trigger the Android system "Share" or "Save" intent | *None* |
+
+---
+
+### **Class: NotificationList**
+Collaborators: Notification, Entrant, Profile
+
+| Responsibility |
+| :--- |
+| - Store all notifications for a given Entrant |
+| - Mark notifications as read or dismissed |
+| - Provide notification history for profile display |
