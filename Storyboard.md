@@ -29,8 +29,7 @@
 
 NEW EDIT TEST
 
-<img width="1058" height="1094" alt="Group 41 (2)" src="https://github.com/user-attachments/assets/446dc4d2-124a-4fdd-8946-f735249fa9ab" />
-
+<img width="1800" alt="Group 41" src="https://github.com/user-attachments/assets/81e92e67-3eac-47d4-8e7d-26ad5caa00cb" />
 
 
 
