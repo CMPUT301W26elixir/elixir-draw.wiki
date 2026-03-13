@@ -30,5 +30,5 @@
 
 
 NEW EDIT TEST
-<img width="3017" height="3230" alt="Group 40 (1)" src="https://github.com/user-attachments/assets/f585745d-7727-46d6-9c22-95878e3b8320" />
+<img width="1000" alt="Group 40 (1)" src="https://github.com/user-attachments/assets/f585745d-7727-46d6-9c22-95878e3b8320" />
 
