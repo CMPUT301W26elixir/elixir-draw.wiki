@@ -12,7 +12,7 @@
 <img src="https://github.com/user-attachments/assets/35b7d38e-236e-4f65-a64f-adbdb87b7921" width="100%">
 
 ### Entrant: View lottery results
-<img src="https://github.com/user-attachments/assets/48a46beb-14bc-4257-9ad0-d16f54918278" width="100%">
+<img width="2000" alt="Group 41" src="https://github.com/user-attachments/assets/81e92e67-3eac-47d4-8e7d-26ad5caa00cb" />
 
 ## Organizer Storyboards
 
