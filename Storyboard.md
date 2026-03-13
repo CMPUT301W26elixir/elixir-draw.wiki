@@ -27,9 +27,7 @@
 ### Admin: Admin View
 <img src="https://github.com/user-attachments/assets/0bbf5122-39c8-44c0-8243-242f71335d6a" width="100%">
 
-NEW EDIT TEST
 
-<img width="2000" alt="Group 41" src="https://github.com/user-attachments/assets/81e92e67-3eac-47d4-8e7d-26ad5caa00cb" />
 
 
 
