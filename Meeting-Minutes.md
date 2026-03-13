@@ -154,3 +154,86 @@ Document major classes and relationships and finalize the diagram new the end of
 - Javadocs
 - UML Diagram
 
+## March 10, 2026
+### Attendance
+- [x] Jordan
+- [x] Ilya
+- [ ] Ahyan
+- [x] Fahad
+- [x] Faiz
+- [x] Priyanshu
+
+### Discussion Summary
+- Testing expectations
+  - Unit tests should ensure navigation flows correctly between pages
+  - UI tests should cover main functionalities
+    - Joining an event
+    - Leaving an event
+    - Basic event interactions
+  - Tests do not need to be extremely detailed
+  - Under normal/optimal use, the application should function as intended
+
+- Navigation and UI behavior
+  - Ensure the app can properly move between different screens/pages
+  - Verify page transitions and correct activity loading
+
+- Unit testing focus
+  - Model classes
+  - Controllers
+  - ViewModel / model interactions
+
+- Input validation
+  - If inputs are simple strings and validated manually (e.g., calendar input)
+  - Android provides built-in components (such as calendar pickers) that handle validation automatically
+
+- UML expectations
+  - UML does not need to be extremely detailed
+  - Main requirement is that it should not be blatantly incorrect
+  - Focus on representing the core classes and relationships correctly
+
+- Development priority
+  - Functionality first
+  - Part 3 mainly focuses on producing a working application
+
+### Sprint Planning
+- UML Diagram
+  - Fahad
+  - Ahyan
+  - Create and organize UML structure for the system
+
+- Backend Development
+  - Ilya
+  - Priyanshu
+  - Faiz
+  - Continue backend implementation
+  - Complete remaining entrant functionality (approximately half already implemented)
+  - After entrant functionality is complete, shift focus to organizer functionality
+
+- Admin Features
+  - Implement admin functions
+    - Viewing all events
+    - Basic administrative controls
+  - Features are relatively simple and build on existing event functionality
+
+- Frontend Integration
+  - Jordan
+  - Connect backend logic with frontend UI
+  - Implement XML layouts and integrate with controllers/models
+
+- Development Scope
+  - Complete 23 user stories during this phase
+
+### TODO
+- Implement unit tests for models and controllers
+- Implement UI tests for major user actions
+  - Joining events
+  - Leaving events
+  - Basic navigation
+- Complete entrant functionality
+- Begin organizer functionality implementation
+- Implement basic admin features
+  - View all events
+- Connect frontend UI with backend logic
+- Finalize UML diagram
+- Ensure the app works correctly under normal use
+
