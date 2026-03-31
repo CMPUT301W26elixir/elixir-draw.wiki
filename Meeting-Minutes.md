@@ -237,3 +237,110 @@ Document major classes and relationships and finalize the diagram new the end of
 - Finalize UML diagram
 - Ensure the app works correctly under normal use
 
+## March 17, 2026
+### Attendance
+- [x] Jordan  
+- [x] Ilya  
+- [x] Ahyan  
+- [x] Fahad  
+- [x] Faiz  
+- [x] Priyanshu  
+
+### Discussion Summary
+- UI / UX Improvements
+  - Make buttons more visually clear when clickable
+  - Change heart icon to red
+  - Ensure login screen is not the first screen shown
+  - Require users to sign up when joining an event
+
+- Development Approach
+  - Focus on finishing all user stories first
+  - Add “wow factor” features after core functionality is complete
+
+- Feedback & Code Quality
+  - Address all feedback based on errors
+  - Each member responsible for fixing issues in their own work
+
+- Backend / Data Structure
+  - Implement comments as a nested subcollection
+  - Store top-level comments as root documents
+  - Include replies as an array within each comment
+
+### Sprint Planning
+- Admin Features
+  - Faiz
+  - Implement admin functionality
+
+- UI Tests / Profile Features
+  - Ilya
+  - Work on profile picture features
+  - Implement UI tests
+
+- QR Code / CSV / Storyboards
+  - Jordan
+  - Implement QR code functionality
+  - Work on CSV export
+  - Continue storyboard development (in progress)
+
+- Backend Development
+  - Priyanshu
+  - Implement backend for new user stories
+
+- UML + Frontend
+  - Fahad
+  - Finalize UML diagram
+  - Continue frontend implementation
+
+- UML / Documentation / Full Stack
+  - Ahyan
+  - Work on UML
+  - Complete Javadocs
+  - Assist with frontend and backend
+
+### TODO
+- Improve button clarity for clickable states  
+- Update heart icon to red  
+- Adjust login flow (not first screen)  
+- Require signup before joining events  
+- Complete all remaining user stories  
+- Address all code feedback and errors  
+- Implement nested comment structure  
+- Finalize UML diagram  
+- Continue frontend and backend implementation  
+- Complete QR code and CSV features  
+- Finish and refine storyboards
+
+## March 24, 2026
+### Attendance
+- [x] Jordan  
+- [x] Ilya  
+- [x] Ahyan  
+- [ ] Fahad  
+- [x] Faiz  
+- [x] Priyanshu  
+
+### Discussion Summary
+- Work on admin events UI  
+- Work on profile UI  
+- Update storyboards  
+- Research auto-complete prediction with the thing jonathan sent
+
+### Spring Planning
+- Ahyan
+  - Notifications / finishing up lottery features
+- Faiz
+  - Continue admin implementation
+- Ilya
+  - Profile pictures 😭
+- Priyanshu
+  - Comments
+- Fahad
+ - Search filters
+- Jordan
+  - CSV / Maps / UI improvements
+
+### TODO
+- Finish up a majority of the remaining backlogs
+- Clean up any features that may have issues
+- Update storyboards
+- Add profile pictures
