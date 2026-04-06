@@ -58,7 +58,38 @@
 ### Admin: Admin View
 <img src="https://github.com/user-attachments/assets/0bbf5122-39c8-44c0-8243-242f71335d6a" width="100%">
 
+---
 
+# Part 4: Storyboard
 
+## Entrant Storyboards
+
+### Entrant: Profile Setup and Management
+<img src="https://github.com/user-attachments/assets/0e84487c-d693-4c7d-bcec-cb9f3cd53f27" width="100%">
+
+### Entrant: Join Event Waitlist
+<img src="https://github.com/user-attachments/assets/4999b6c5-55dd-4206-9a48-5537877ade96" width="100%">
+
+### Entrant: Leave Event Waitlist
+<img src="https://github.com/user-attachments/assets/c4a9fb53-eb82-48b0-b2c8-b54fe7c5acc5" width="100%">
+
+### Entrant: View lottery results
+<img width="2000" alt="Group 41" src="https://github.com/user-attachments/assets/be0e75b3-1118-42f8-8438-7b87616eb3fa" />
+
+## Organizer Storyboards
+
+### Organizer: Create Event
+<img src="https://github.com/user-attachments/assets/06834bb2-065f-45f6-9200-bbfd70d15d4e" width="100%">
+
+### Organizer: Manage Event & Lottery
+<img width="2000" alt="Group 40 (2)" src="https://github.com/user-attachments/assets/104f7504-d99d-4d7a-96ed-5010b18e0c9d" />
+
+### Organizer: Draw Replacement
+<img width="2000" alt="Group 40 (2)" src="https://github.com/user-attachments/assets/7a041811-875d-4c62-82d1-86d0e3fccc66" />
+
+## Admin Storyboards
+
+### Admin: Admin View Pages
+<img src="https://github.com/user-attachments/assets/a0f31003-7f06-4e3d-80cf-3fabfb26ea0e" width="100%">
 
 
