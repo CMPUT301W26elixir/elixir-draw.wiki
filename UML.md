@@ -4,4 +4,6 @@
 </p>
 
 # Part 4: UML
-[Upload Here]
+<p align="center">
+  <img src="YOUR_GITHUB_IMAGE_URL_HERE" width="850">
+</p>
