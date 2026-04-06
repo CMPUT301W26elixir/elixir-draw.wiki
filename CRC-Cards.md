@@ -1,225 +1,166 @@
 ## Actor Classes
 
-### **Class: Entrant**
-Collaborators: Profile, QRScanner, WaitingList, GPSManager, Notification, EntrantLocation
+### Class: Entrant
 
-| Responsibility |
-| :--- |
-| - Maintain personal profile |
-| - Scan QR codes to view event details |
-| - Join/Leave a Waiting List for an event |
-| - Provide geolocation data when joining if required |
-| - Accept or decline an invitation after being chosen |
-| - View status (Waiting, Selected, Cancelled) |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Maintain personal profile <br> - Scan QR codes to view event details <br> - Join/Leave a Waiting List for an event <br> - Provide geolocation data when joining if required <br> - Accept or decline an invitation after being chosen <br> - View status (Waiting, Selected, Cancelled) | - Profile <br> - QRScanner <br> - WaitingList <br> - GPSManager <br> - Notification <br> - EntrantLocation |
 
 ---
 
-### **Class: Organizer**
-Collaborators: Event, QRCodeGenerator, LotteryEngine, WaitingList, EnrolledList
+### Class: Organizer
 
-| Responsibility |
-| :--- |
-| - Create and publish new events |
-| - Generate QR codes for event promotion |
-| - Set lottery constraints (Capacity, Deadlines) |
-| - Trigger the sampling/drawing process |
-| - Manage the final attendee list and cancel participants |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Create and publish new events <br> - Generate QR codes for event promotion <br> - Set lottery constraints (Capacity, Deadlines) <br> - Trigger the sampling/drawing process <br> - Manage the final attendee list and cancel participants | - Event <br> - QRCodeGenerator <br> - LotteryEngine <br> - WaitingList <br> - EnrolledList |
 
 ---
 
-### **Class: Administrator**
-Collaborators: FirebaseManager, Event, Entrant, Organizer
+### Class: Administrator
 
-| Responsibility |
-| :--- |
-| - Manage system-wide infrastructure |
-| - Remove inappropriate events or profiles |
-| - Oversee system integrity and roles |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Manage system-wide infrastructure <br> - Remove inappropriate events or profiles <br> - Oversee system integrity and roles | - FirebaseManager <br> - Event <br> - Entrant <br> - Organizer |
 
 ---
 
 ## Core Logic & Data Classes
 
-### **Class: Event**
-Collaborators: ImageUploader, Organizer, LotteryEngine, WaitingList, EnrolledList, InvitedList, CancelledList
+### Class: Event
 
-| Responsibility |
-| :--- |
-| - Store metadata (Name, Price, Dates, Poster) |
-| - Link to a specific Organizer |
-| - Track registration status (Open/Closed) |
-| - Maintain references to all associated lists |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Store metadata (Name, Price, Dates, Poster) <br> - Link to a specific Organizer <br> - Track registration status (Open/Closed) <br> - Maintain references to all associated lists | - ImageUploader <br> - Organizer <br> - LotteryEngine <br> - WaitingList <br> - EnrolledList <br> - InvitedList <br> - CancelledList |
 
 ---
 
-### **Class: WaitingList**
-Collaborators: Entrant, GPSManager, LotteryEngine
+### Class: WaitingList
 
-| Responsibility |
-| :--- |
-| - Hold a collection of interested Entrants |
-| - Store geolocation data for each entrant entry |
-| - Provide a pool of candidates for selection |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Hold a collection of interested Entrants <br> - Store geolocation data for each entrant entry <br> - Provide a pool of candidates for selection | - Entrant <br> - GPSManager <br> - LotteryEngine |
 
 ---
 
-### **Class: InvitedList**
-Collaborators: LotteryEngine, Notification
+### Class: InvitedList
 
-| Responsibility |
-| :--- |
-| - Track Entrants who have been selected by the lottery |
-| - Monitor acceptance/decline responses from Entrants |
-| - Trigger redraws when an Entrant declines |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Track Entrants who have been selected by the lottery <br> - Monitor acceptance/decline responses from Entrants <br> - Trigger redraws when an Entrant declines | - LotteryEngine <br> - Notification |
 
 ---
 
-### **Class: EnrolledList**
-Collaborators: InvitedList, Event, DataExporter
+### Class: EnrolledList
 
-| Responsibility |
-| :--- |
-| - Store Entrants who accepted their invitation |
-| - Enforce capacity limits for the event |
-| - Provide enrolled data for export |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Store Entrants who accepted their invitation <br> - Enforce capacity limits for the event <br> - Provide enrolled data for export | - InvitedList <br> - Event <br> - DataExporter |
 
 ---
 
-### **Class: CancelledList**
-Collaborators: InvitedList, Notification
+### Class: CancelledList
 
-| Responsibility |
-| :--- |
-| - Track Entrants who declined or were removed |
-| - Notify affected Entrants of their cancellation |
-
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Track Entrants who declined or were removed <br> - Notify affected Entrants of their cancellation | - InvitedList <br> - Notification |
 ---
 
-### **Class: LotteryEngine**
-Collaborators: WaitingList, InvitedList, Event
+### Class: LotteryEngine
 
-| Responsibility |
-| :--- |
-| - Randomly select participants from the Waiting List |
-| - Move selected Entrants to the Invited List |
-| - Ensure selection fairness and capacity limits |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Randomly select participants from the Waiting List <br> - Move selected Entrants to the Invited List <br> - Ensure selection fairness and capacity limits | - WaitingList <br> - InvitedList <br> - Event |
 
 ---
 
 ## Infrastructure Classes
 
-### **Class: FirebaseManager**
-Collaborators: Event, Entrant, Organizer, Administrator, ImageUploader
+### Class: FirebaseManager
 
-| Responsibility |
-| :--- |
-| - Synchronize event and user data in real-time |
-| - Handle authentication and role-based access |
-| - Store and retrieve event poster images |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Synchronize event and user data in real-time <br> - Handle authentication and role-based access <br> - Store and retrieve event poster images | - Event <br> - Entrant <br> - Organizer <br> - Administrator <br> - ImageUploader |
 
 ---
 
-### **Class: NotificationService**
-Collaborators: LotteryEngine, Entrant, Event
+### Class: NotificationService
 
-| Responsibility |
-| :--- |
-| - Alert Entrants when they are sampled |
-| - Alert Entrants if they were not selected |
-| - Remind Entrants of upcoming deadlines |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Alert Entrants when they are sampled <br> - Alert Entrants if they were not selected <br> - Remind Entrants of upcoming deadlines | - LotteryEngine <br> - Entrant <br> - Event |
 
 ---
 
-### **Class: Notification**
-Collaborators: NotificationService, Entrant, Event
+### Class: Notification
 
-| Responsibility |
-| :--- |
-| - Store the content and type of a single notification |
-| - Track whether the notification has been read |
-| - Link notification to a relevant event or list |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Store the content and type of a single notification <br> - Track whether the notification has been read <br> - Link notification to a relevant event or list | - NotificationService <br> - Entrant <br> - Event |
 
 ---
 
 ## Utility & Supporting Classes
 
-### **Class: QRScanner**
-Collaborators: Event, Entrant
+### Class: QRScanner
 
-| Responsibility |
-| :--- |
-| - Interface with device camera to capture codes |
-| - Decode QR data into a usable Event ID |
-| - Handle errors for invalid or corrupted codes |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Interface with device camera to capture codes <br> - Decode QR data into a usable Event ID <br> - Handle errors for invalid or corrupted codes | - Event <br> - Entrant |
 
 ---
 
-### **Class: ImageUploader**
-Collaborators: FirebaseManager, Event
+### Class: ImageUploader
 
-| Responsibility |
-| :--- |
-| - Compress and format images for storage |
-| - Retrieve image URLs for display in the app |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Compress and format images for storage <br> - Retrieve image URLs for display in the app | - FirebaseManager <br> - Event |
 
 ---
 
-### **Class: GPSManager**
-Collaborators: EntrantLocation, Event
+### Class: GPSManager
 
-| Responsibility |
-| :--- |
-| - Request and verify device location permissions |
-| - Capture current latitude/longitude coordinates |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Request and verify device location permissions <br> - Capture current latitude/longitude coordinates | - EntrantLocation <br> - Event |
 
 ---
 
-### **Class: EntrantLocation**
-Collaborators: Entrant, Event, WaitingList
+### Class: EntrantLocation
 
-| Responsibility |
-| :--- |
-| - Store latitude/longitude for a specific Entrant entry |
-| - Compare stored location against event geo-requirements |
-| - Provide location data to the Waiting List entry |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Store latitude/longitude for a specific Entrant entry <br> - Compare stored location against event geo-requirements <br> - Provide location data to the Waiting List entry | - Entrant <br> - Event <br> - WaitingList |
 
 ---
 
-### **Class: QRCodeGenerator**
-Collaborators: Event, FirebaseManager
+### Class: QRCodeGenerator
 
-| Responsibility |
-| :--- |
-| - Convert Event metadata into a unique QR code image |
-| - Save generated QR codes to the device or cloud |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Convert Event metadata into a unique QR code image <br> - Save generated QR codes to the device or cloud | - Event <br> - FirebaseManager |
 
 ---
 
-### **Class: Profile**
-Collaborators: FirebaseManager, NotificationList
+### Class: Profile
 
-| Responsibility |
-| :--- |
-| - Display and edit user data (Name, Email, etc.) |
-| - Display event participation history |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Display and edit user data (Name, Email, etc.) <br> - Display event participation history | - FirebaseManager <br> - NotificationList |
 
 ---
 
-### **Class: NotificationList**
-Collaborators: Notification, Entrant, Profile
+### Class: NotificationList
 
-| Responsibility |
-| :--- |
-| - Store all notifications for a given Entrant |
-| - Mark notifications as read or dismissed |
-| - Provide notification history for profile display |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Store all notifications for a given Entrant <br> - Mark notifications as read or dismissed <br> - Provide notification history for profile display | - Notification <br> - Entrant <br> - Profile |
 
 ---
 
-### **Class: DataExporter**
-Collaborators: EnrolledList
+### Class: DataExporter
 
-| Responsibility |
-| :--- |
-| - Compile enrolled Entrant data into CSV format |
-| - Trigger the Android system Share or Save intent |
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Compile enrolled Entrant data into CSV format <br> - Trigger the Android system Share or Save intent | - EnrolledList |
+
+---
