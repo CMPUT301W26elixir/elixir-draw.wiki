@@ -1,4 +1,4 @@
-# Part 2 Storyboard
+# Part 2: Storyboard
 ## Entrant Storyboards
 
 ### Entrant: Profile Setup and Management
@@ -29,7 +29,7 @@
 
 ---
 
-# Part 3 Storyboard
+# Part 3: Storyboard
 
 ## Entrant Storyboards
 
