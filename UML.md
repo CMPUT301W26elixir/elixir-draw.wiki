@@ -4,6 +4,4 @@
 </p>
 
 # Part 4: UML
-<p align="center">
-  <img src="https://github.com/user-attachments/files/26522061" width="750">
-</p>
+ [View UML Diagram (PDF)](https://github.com/user-attachments/files/26522061/Blank.diagram.5.pdf)
