@@ -5,5 +5,5 @@
 
 # Part 4: UML
 <p align="center">
-  <img src="YOUR_GITHUB_IMAGE_URL_HERE" width="850">
+  <img src="YOUR_GITHUB_IMAGE_URL_HERE" width="750">
 </p>
