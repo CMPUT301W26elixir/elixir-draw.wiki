@@ -344,3 +344,39 @@ Document major classes and relationships and finalize the diagram new the end of
 - Clean up any features that may have issues
 - Update storyboards
 - Add profile pictures
+
+## March 31, 2026
+### Attendance
+- [x] Jordan  
+- [ ] Ilya  
+- [x] Ahyan  
+- [x] Fahad  
+- [x] Faiz  
+- [x] Priyanshu  
+
+### Discussion Summary
+- Last run through of code to see if everythings going well
+- Final questions about presentation, implementations, changes
+
+### Spring Planning
+- Ahyan
+  - Finish up notifications and UML
+- Fahad
+  - Draw Replacement fixes and UML, Notis
+- Faiz
+  - Admin fixes
+- Jordan
+  - UI Tests, Unit Tests, UI updates, Storyboards
+- Ilya
+  - UML, UI tests, Unit Tests
+- Priyanshu
+  - Javadocs, UML, UI tests, Final organizer features
+
+### TODO
+- Complete the final backlogs
+- Test app to ensure everything works
+- Notification fixes
+- Javadocs
+- UI/UNIT tests
+- Update Storyboards
+- UML Updates
