@@ -5,5 +5,5 @@
 
 # Part 4: UML
 <p align="center">
-  <img src="YOUR_GITHUB_IMAGE_URL_HERE" width="750">
+  <img src="[Blank diagram (5).pdf](https://github.com/user-attachments/files/26522061/Blank.diagram.5.pdf)" width="750">
 </p>
